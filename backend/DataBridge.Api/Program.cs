@@ -72,18 +72,52 @@ using (var scope = app.Services.CreateScope())
 
 app.MapGet("/", () => Results.Ok("healthy"));
 
+app.MapGet("/api/users", async (IDbConnectionFactory connectionFactory) =>
+{
+    var devConn = await connectionFactory.GetConnectionString("dev");
+    var testConn = await connectionFactory.GetConnectionString("test");
+
+    async Task<List<User>> GetUsers(string connString)
+    {
+        var users = new List<User>();
+
+        await using var conn = new NpgsqlConnection(connString);
+        await conn.OpenAsync();
+
+        await using var cmd = new NpgsqlCommand(
+            "SELECT id, username, email FROM users;",
+            conn);
+
+        await using var reader = await cmd.ExecuteReaderAsync();
+
+        while (await reader.ReadAsync())
+        {
+            users.Add(new User
+            {
+                Id = reader.GetInt32(0),
+                Username = reader.GetString(1),
+                Email = reader.GetString(2)
+            });
+        }
+
+        return users;
+    }
+
+    var devUsers = await GetUsers(devConn!);
+    var testUsers = await GetUsers(testConn!);
+
+    return Results.Ok(new
+    {
+        dev = devUsers,
+        test = testUsers
+    });
+});
+
 app.MapPost("/api/copy", async (
-    IAmazonSQS sqs, IConfiguration config
+    IAmazonSQS sqs, IConfiguration config, CopyJob job
 ) =>
 {
-    var queUrl = Environment.GetEnvironmentVariable("COPY_QUEUE_URL"); ;
-    var job = new CopyJob
-    {
-        SourceEnvironment = "test",
-        TargetEnvironment = "dev",
-        SourceTable = "users",
-        TargetTable = "users"
-    };
+    var queUrl = Environment.GetEnvironmentVariable("COPY_QUEUE_URL");
 
     await sqs.SendMessageAsync(queUrl, JsonSerializer.Serialize(job));
 
