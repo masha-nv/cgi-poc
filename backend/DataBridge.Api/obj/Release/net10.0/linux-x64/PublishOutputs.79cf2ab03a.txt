@@ -1,0 +1,8 @@
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/appsettings.Development.json
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/appsettings.json
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/runtimeconfig.template.json
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/DataBridge.Api.pdb
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/libicudata.so.68.2.0.9
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/libicui18n.so.68.2.0.9
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/libicuuc.so.68.2.0.9
+/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/deploy/DataBridge.Api

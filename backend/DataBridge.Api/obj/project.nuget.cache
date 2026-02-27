@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "r/ljKH3o0m4=",
+  "success": true,
+  "projectFilePath": "/Users/masha/Desktop/workspace/cgi-poc/backend/DataBridge.Api/DataBridge.Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/masha/.nuget/packages/awssdk.core/4.0.3.12/awssdk.core.4.0.3.12.nupkg.sha512",
+    "/Users/masha/.nuget/packages/awssdk.extensions.netcore.setup/4.0.3.22/awssdk.extensions.netcore.setup.4.0.3.22.nupkg.sha512",
+    "/Users/masha/.nuget/packages/awssdk.secretsmanager/4.0.4.6/awssdk.secretsmanager.4.0.4.6.nupkg.sha512",
+    "/Users/masha/.nuget/packages/awssdk.sqs/4.0.2.14/awssdk.sqs.4.0.2.14.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.aspnetcore.openapi/10.0.1/microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.icu.icu4c.runtime/68.2.0.9/microsoft.icu.icu4c.runtime.68.2.0.9.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.icu.icu4c.runtime.linux-arm64/68.2.0.9/microsoft.icu.icu4c.runtime.linux-arm64.68.2.0.9.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.icu.icu4c.runtime.linux-x64/68.2.0.9/microsoft.icu.icu4c.runtime.linux-x64.68.2.0.9.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.icu.icu4c.runtime.win-arm64/68.2.0.9/microsoft.icu.icu4c.runtime.win-arm64.68.2.0.9.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.icu.icu4c.runtime.win-x64/68.2.0.9/microsoft.icu.icu4c.runtime.win-x64.68.2.0.9.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.icu.icu4c.runtime.win-x86/68.2.0.9/microsoft.icu.icu4c.runtime.win-x86.68.2.0.9.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.net.illink.tasks/10.0.1/microsoft.net.illink.tasks.10.0.1.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/Users/masha/.nuget/packages/npgsql/10.0.1/npgsql.10.0.1.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/10.0.1/microsoft.netcore.app.runtime.linux-x64.10.0.1.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/10.0.1/microsoft.aspnetcore.app.runtime.linux-x64.10.0.1.nupkg.sha512",
+    "/Users/masha/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.1/microsoft.netcore.app.host.linux-x64.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

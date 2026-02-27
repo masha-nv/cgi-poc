@@ -1,0 +1,6 @@
+@DataBridge.Api_HostAddress = http://localhost:5065
+
+POST {{DataBridge.Api_HostAddress}}/api/copy
+Accept: application/json
+
+###
